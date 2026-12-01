@@ -85,7 +85,7 @@ They are **not** necessarily JavaScript or TypeScript developers.
 Every mode follows the same basic pattern: **config → load → display**.
 
 **Config screen:**
-User specifies a BAM/CRAM source (local path or HTTP URL), genomic filters
+User specifies a BAM/CRAM source (local path), genomic filters
 (region, MAPQ, read type), modification filters (tag, strand, probability
 threshold), and output options (sampling, window size, record limits for
 pagination). These settings are collected as a configuration object and

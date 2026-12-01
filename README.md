@@ -109,7 +109,7 @@ in the header scale all text in the app, including chart labels and legend.
 
 | Mode | Entry point | Input | Output | Key use case |
 |---|---|---|---|---|
-| **QC** | GUI button | BAM/CRAM/Mod-BAM file or URL | Interactive charts (no file output) | Assess read quality, length distribution, modification patterns |
+| **QC** | GUI button | BAM/CRAM/Mod-BAM file path | Interactive charts (no file output) | Assess read quality, length distribution, modification patterns |
 | **Swipe** | GUI button | BAM/CRAM + BED file (annotations) | Modified BED file with decisions | Accept/reject annotated features by visual inspection |
 | **Locate Reads** | GUI button | BAM/CRAM + text file (read IDs) | BED6 file with coordinates | Find genomic positions of specific reads |
 | **AI Chat** | GUI button or `nanalogue-chat` CLI | BAM/CRAM directory + natural language question | LLM response + optional exported files | Ask complex questions; LLM generates and executes Python |
@@ -127,7 +127,7 @@ We demonstrate QC with a small BAM file containing simulated
 sequencing data.
 
 The configuration screen allows setting:
-- BAM/CRAM source (local file or URL)
+- BAM/CRAM source (local file path)
 - Modification filter (e.g., `+T`, `-m`, `+a`)
 - Genomic region (e.g., `chrI:1000-50000`)
 - Mod region to restrict modification filtering to a sub-region
@@ -192,7 +192,7 @@ Interactive annotation curation. Displays modification signal plots for each
 annotation in a BED file, allowing the user to accept or reject each one.
 
 The configuration screen allows setting:
-- BAM/CRAM source (local file or URL)
+- BAM/CRAM source (local file path)
 - BED annotations file path (You need a BED file with at least four tab-separated columns: contig, start, end, read name)
 - Output file path
 - Modification filter (e.g., `+T`, `-m`)
@@ -230,7 +230,7 @@ coordinates in a BAM/CRAM file. Useful for finding where specific reads of
 interest map in the genome.
 
 The configuration screen allows setting:
-- BAM/CRAM source (local file or URL)
+- BAM/CRAM source (local file path)
 - Read ID file (plain text, one read ID per line)
 - Region (optional, e.g., `chr3` or `chrI:1000-50000`) to speed up processing
 - Full region checkbox to restrict to reads that completely span the region

@@ -37,7 +37,7 @@ interface GzipPage {
  * Decompresses a gzip file as a stream and returns one page of its text.
  *
  * Node's gunzip continues across concatenated gzip members, so BGZF files
- * are read in full. Decompression stops once the page is full, so each call
+ * are supported. Decompression stops once the page is full, so each call
  * costs at most offset + requestedBytes of decompression, however large the
  * file decompresses (including gzip bombs). The total decompressed size is
  * therefore never known.
